@@ -1,532 +1,124 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Saheli — AI-Powered Women's Safety Platform | Sumit Kolpe</title>
-  <meta name="description" content="Saheli — India's first AI-powered women's safety platform. National Aegis Graham Bell Award 2025. AICTE government research grant. Real-time distress detection, silent SOS, and sub-3-second emergency alerts." />
-  <meta name="keywords" content="Saheli, Women's Safety, AI, NLP, Voice Detection, SOS, Python, TensorFlow, Aegis Graham Bell, AICTE, Sumit Kolpe" />
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon" />
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
-
-  <!-- Fonts -->
-  <link href="https://fonts.googleapis.com" rel="preconnect" />
-  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900&display=swap" rel="stylesheet" />
-
-  <!-- Vendor CSS -->
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet" />
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
-
-  <!-- Main CSS -->
-  <link href="assets/css/main.css" rel="stylesheet" />
-
-  <style>
-    /* ── Swiper image sizing ── */
-    .project-slide {
-      width: 100%;
-      height: 68vh;
-      object-fit: cover;
-      display: block;
-    }
-    @media (max-width: 992px) { .project-slide { height: 50vh; } }
-    @media (max-width: 576px) { .project-slide { height: 38vh; } }
-
-    /* ── Sticky sidebar ── */
-    .project-info-card {
-      position: sticky;
-      top: 80px;
-    }
-
-    /* ── Meta list ── */
-    .meta-list li {
-      padding: 0.45rem 0;
-      border-bottom: 1px solid rgba(0,0,0,0.06);
-      font-size: 0.92rem;
-    }
-    .meta-list li:last-child { border-bottom: none; }
-
-    /* ── Highlight badge pills ── */
-    .highlight-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #eef5ff;
-      border: 1px solid #cfe2ff;
-      border-radius: 20px;
-      padding: 5px 14px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      color: #0a58ca;
-    }
-
-    /* ── Result stat boxes ── */
-    .result-stat {
-      background: #f8f9fa;
-      border: 1px solid #e9ecef;
-      border-radius: 10px;
-      padding: 16px 12px;
-      text-align: center;
-    }
-    .result-stat .stat-num {
-      font-size: 1.6rem;
-      font-weight: 700;
-      color: #0d6efd;
-      line-height: 1;
-      margin-bottom: 4px;
-    }
-    .result-stat .stat-label {
-      font-size: 0.78rem;
-      color: #6c757d;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    /* ── Floating actions (mobile only) ── */
-    .floating-actions {
-      position: fixed;
-      right: 18px;
-      bottom: 24px;
-      z-index: 1100;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-    .floating-actions .btn { min-width: 190px; white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
-    @media (min-width: 992px) { .floating-actions { display: none; } }
-
-    /* ── Page-title action buttons ── */
-    .page-title-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-top: 1rem;
-    }
-    @media (min-width: 992px) { .page-title-actions { margin-top: 0; } }
-  </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Saheli: AI-Powered Women&#x27;s Safety Platform | Sumit Kolpe</title>
+  <meta name="description" content="Case study: Saheli, a hands-free AI women&#x27;s safety platform with on-device distress detection, sub-2-second alert routing and a police command dashboard. Built and led by Sumit Kolpe.">
+  <meta name="author" content="Sumit Pradeep Kolpe">
+  <meta property="og:title" content="Saheli: AI-Powered Women&#x27;s Safety Platform | Sumit Kolpe">
+  <meta property="og:description" content="Case study: Saheli, a hands-free AI women&#x27;s safety platform with on-device distress detection, sub-2-second alert routing and a police command dashboard. Built and led by Sumit Kolpe.">
+  <meta property="og:image" content="https://hacksk1008.github.io/assets/img/gallery/aegis-1.jpg">
+  <meta name="color-scheme" content="light dark">
+  <script>(function(){try{var t=localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/portfolio.css" rel="stylesheet">
 </head>
-
-<body class="portfolio-details-page">
-
-  <!-- ══════════════════ HEADER ══════════════════ -->
-  <header id="header" class="header dark-background d-flex flex-column">
-    <i class="header-toggle d-xl-none bi bi-list"></i>
-
-    <div class="profile-img">
-      <img src="assets/img/my-profile-img.jpg" alt="Sumit Kolpe" class="img-fluid rounded-circle" />
-    </div>
-
-    <a href="index.html" class="logo d-flex align-items-center justify-content-center">
-      <h1 class="sitename">Sumit Kolpe</h1>
-    </a>
-
-    <div class="social-links text-center">
-      <a href="https://www.linkedin.com/in/sumitkolpe1008/" class="linkedin" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
-      <a href="https://wa.me/qr/C22YNP55MTIWJ1" class="Whatsapp" title="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="bi bi-whatsapp"></i></a>
-      <a href="https://www.instagram.com/sumitkolpe1008/" class="instagram" title="Instagram" target="_blank" rel="noopener noreferrer"><i class="bi bi-instagram"></i></a>
-    </div>
-
-    <nav id="navmenu" class="navmenu">
-      <ul>
-        <li><a href="index.html#hero" class="active"><i class="bi bi-house navicon"></i> Home</a></li>
-        <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
-        <li><a href="index.html#skills"><i class="bi bi-code-slash navicon"></i> Skills</a></li>
-        <li><a href="index.html#portfolio"><i class="bi bi-folder navicon"></i> Projects</a></li>
-        <li><a href="index.html#internships"><i class="bi bi-briefcase navicon"></i> Internships</a></li>
-        <li><a href="index.html#patent"><i class="bi bi-file-earmark-medical navicon"></i> Patent</a></li>
-        <li><a href="index.html#services"><i class="bi bi-trophy navicon"></i> Achievements</a></li>
-        <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
-        <li><a href="index.html#certificate"><i class="bi bi-patch-check-fill navicon"></i> Certifications</a></li>
-        <li><a href="index.html#leadership"><i class="bi bi-people-fill navicon"></i> Leadership</a></li>
-        <li><a href="index.html#testimonials"><i class="bi bi-chat-quote navicon"></i> Testimonials</a></li>
-        <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a href="index.html" class="brand" aria-label="Sumit Kolpe, home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40" width="38" height="38"><defs><linearGradient id="skg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0b1f3a"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#skg)"/><rect x=".5" y=".5" width="39" height="39" rx="10.5" fill="none" stroke="#fff" stroke-opacity=".12"/><text x="20" y="21.5" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="-.5" fill="#fff">SK</text><path d="M9.5 31.5 L15.5 27.5 L21 29.5 L30 25.5" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="25.5" r="3.8" fill="#38bdf8" fill-opacity=".18"/><circle cx="30" cy="25.5" r="2.2" fill="#38bdf8"/></svg></span><span class="brand-text"><span class="brand-name">Sumit Kolpe</span><span class="brand-sub">Data Science · ML · AI</span></span></a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links"><i class="bi bi-list"></i></button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#experience">Experience</a></li>
+        <li><a href="index.html#projects">Projects</a></li>
+        <li><a href="index.html#research">Research</a></li>
+        <li><a href="index.html#awards">Awards</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li class="theme-li"><button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button></li>
+        <li><a class="btn btn-primary" href="assets/docs/Sumit_Kolpe_Resume.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i> Resume</a></li>
       </ul>
-    </nav>
-  </header><!-- /Header -->
+    </div>
+  </header>
+  <main id="main">
 
-  <main class="main">
-
-    <!-- ══════════════════ PAGE TITLE ══════════════════ -->
-    <div class="page-title dark-background">
+    <section class="d-hero">
       <div class="container">
-        <div class="d-lg-flex justify-content-between align-items-center">
-
-          <!-- Left: title + breadcrumb -->
-          <div>
-            <h1 class="mb-1">Saheli — AI-Powered Women's Safety Platform</h1>
-            <p class="mb-2 text-white-50" style="font-size:0.95rem;">
-              Aegis Graham Bell Award 2025 &nbsp;·&nbsp; AICTE Govt. Research Grant &nbsp;·&nbsp; Springer Q1 Under Review &nbsp;·&nbsp; Live Platform
-            </p>
-            <nav class="breadcrumbs">
-              <ol>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#portfolio">Projects</a></li>
-                <li class="current">Saheli</li>
-              </ol>
-            </nav>
-          </div>
-
-          <!-- Right: action buttons (desktop) -->
-          <div class="page-title-actions">
-            <button class="btn btn-outline-light btn-sm" data-bs-toggle="modal" data-bs-target="#modalVideo">
-              <i class="bi bi-play-btn me-1"></i> View Demo Video
-            </button>
-            <a href="assets/docs/Saheli_PitchDeck.pptx" class="btn btn-outline-light btn-sm" download>
-              <i class="bi bi-file-earmark-ppt me-1"></i> Download Presentation
-            </a>
-            <a href="assets/docs/Saheli_Doc.pdf" class="btn btn-light btn-sm" download>
-              <i class="bi bi-file-earmark-text me-1"></i> Download Document
-            </a>
-          </div>
-
-        </div>
+        <div class="crumbs"><a href="index.html">Home</a><i class="bi bi-chevron-right"></i><a href="index.html#projects">Projects</a><i class="bi bi-chevron-right"></i><span>Saheli</span></div>
+        <span class="eyebrow">Project</span>
+        <h1>Saheli: AI-Powered Women's Safety Platform</h1>
+        <p class="sub">A hands-free emergency system that recognizes a spoken call for help on the phone itself, then alerts contacts, police and ambulance with live location in under 2 seconds.</p>
+        <div class="badge-line"><span class="badge ">National Aegis Graham Bell Award 2025</span><span class="badge blue">Patent published</span><span class="badge green">AICTE government funding</span></div>
+        <div class="d-actions"><a class="btn btn-primary" href="https://saheli-two.vercel.app/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live site</a><a class="btn btn-outline" href="#demo"><i class="bi bi-play-circle"></i> Demo video</a><a class="btn btn-outline" href="assets/docs/Saheli_PitchDeck.pdf" target="_blank" rel="noopener"><i class="bi bi-easel"></i> Pitch deck</a><a class="btn btn-outline" href="assets/docs/Saheli_Doc.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i> Project document</a></div>
+        <div class="metrics"><div><div class="m">93%+</div><div class="d">distress-detection precision, on device</div></div><div><div class="m">&lt;2 s</div><div class="d">alert routing</div></div><div><div class="m">75%</div><div class="d">smaller model with INT8</div></div><div><div class="m">44%</div><div class="d">faster alert retrieval</div></div><div><div class="m">75 + 60</div><div class="d">women and police stations in research</div></div><div><div class="m">~$10K</div><div class="d">government funding</div></div></div>
       </div>
-    </div><!-- /Page Title -->
+    </section>
 
-    <!-- ══════════════════ PROJECT DETAILS ══════════════════ -->
-    <section id="portfolio-details" class="portfolio-details section">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-        <div class="row gy-4">
+    <section class="d-body">
+      <div class="container d-grid">
+        <article class="prose">
 
-          <!-- ── LEFT: Slider + detail sections ── -->
-          <div class="col-lg-8">
+          <h2>Overview</h2>
+          <p class="lead">Saheli is a women's safety platform that works without touching the phone. It listens on the device for a spoken call for help, then alerts the nearest emergency contacts, police station and ambulance with live location. Police get a real-time command dashboard for incoming alerts and high-risk areas.</p>
+          <p>I led Saheli end to end as product and technical lead, from user research and PRDs to the on-device model, the backend, the police dashboard and the funding pitch.</p>
+          <h2 id="demo">Demo video</h2>
+          <div class="video"><iframe src="https://drive.google.com/file/d/19HPYSF5UyxATqFga_wLkrW0dJuasNNH-/preview" title="Saheli demo video" allow="autoplay; fullscreen" allowfullscreen loading="lazy"></iframe></div><p class="video-note">Video not loading? <a href="https://drive.google.com/file/d/19HPYSF5UyxATqFga_wLkrW0dJuasNNH-/view" target="_blank" rel="noopener">Open it on Google Drive <i class="bi bi-box-arrow-up-right"></i></a></p>
 
-            <!-- Swiper -->
-            <div class="swiper portfolio-details-slider" style="border-radius:12px; overflow:hidden;">
-              <div class="swiper-wrapper">
-                <div class="swiper-slide">
-                  <img src="assets/img/portfolio/saheli-1.jpg" alt="Saheli — AI women's safety platform live demo" class="project-slide" />
-                </div>
-              </div>
-              <div class="swiper-pagination"></div>
-              <div class="swiper-button-prev"></div>
-              <div class="swiper-button-next"></div>
-            </div>
+          <h2>The problem</h2>
+          <p>In an emergency, unlocking a phone, opening an app and pressing a button is often not possible. Most safety apps depend on exactly that. Police stations, for their part, had no single live view of alerts or of where incidents cluster.</p>
 
-            <!-- Result stats -->
-            <div class="row gy-3 mt-3">
-              <div class="col-3">
-                <div class="result-stat">
-                  <div class="stat-num">&lt;3s</div>
-                  <div class="stat-label">Alert Response</div>
-                </div>
-              </div>
-              <div class="col-3">
-                <div class="result-stat">
-                  <div class="stat-num">~92%</div>
-                  <div class="stat-label">Detection Rate</div>
-                </div>
-              </div>
-              <div class="col-3">
-                <div class="result-stat">
-                  <div class="stat-num">+20%</div>
-                  <div class="stat-label">NLP Accuracy Gain</div>
-                </div>
-              </div>
-              <div class="col-3">
-                <div class="result-stat">
-                  <div class="stat-num">1200+</div>
-                  <div class="stat-label">Award Nominations</div>
-                </div>
-              </div>
-            </div>
-
-            <!-- About the Project -->
-            <div class="mt-4">
-              <h4 class="mb-3">About the Project</h4>
-              <p>
-                <strong>Saheli</strong> is India's first AI-powered women's safety platform — a multimodal
-                distress detection system that identifies danger from voice and text, triggers silent emergency
-                alerts, and shares privacy-preserving real-time location with emergency contacts and authorities
-                in <strong>under 3 seconds</strong>. Built as Lead Researcher &amp; NLP Developer with a team of 4,
-                Saheli is live, publicly accessible, and deployed for real-world use.
-              </p>
-              <p>
-                The system was selected from over <strong>1,200 national nominations</strong> and recognised with
-                the <strong>National Aegis Graham Bell Award 2025</strong> by the Ministry of Electronics &amp; IT,
-                Government of India — presented by Shri Jayant Chaudhary, Minister of State for Electronics &amp; IT.
-                It also received a competitive <strong>AICTE Government of India research grant</strong>, and a
-                research paper is currently under review at the <strong>Journal of Big Data (Springer, Q1)</strong>.
-              </p>
-              <p>
-                Saheli integrates NLP-based keyword and sentiment analysis, a lightweight audio classification
-                pipeline optimised for edge devices, and a secure cloud backend with a police-facing dashboard
-                for real-time incident management. The platform prioritises discreet activation, low-latency
-                alerting, and privacy-preserving data handling throughout.
-              </p>
-            </div>
-
-            <!-- Technical Architecture -->
-            <div class="mt-4">
-              <h4 class="mb-3">Technical Architecture</h4>
-              <div class="card shadow-sm">
-                <div class="card-body">
-                  <div class="row gy-3">
-                    <div class="col-md-4">
-                      <h6 class="mb-2"><i class="bi bi-mic-fill text-primary me-2"></i>Detection Layer</h6>
-                      <p style="font-size:0.88rem; color:#6c757d;">Local audio capture → amplitude + spectral feature extraction → ML keyword classifier → NLP sentiment analysis on text input</p>
-                    </div>
-                    <div class="col-md-4">
-                      <h6 class="mb-2"><i class="bi bi-send-fill text-primary me-2"></i>Alert Pipeline</h6>
-                      <p style="font-size:0.88rem; color:#6c757d;">Distress trigger → Haversine proximity sort → Twilio SMS/call dispatch → silent background operation (fake shutdown mode)</p>
-                    </div>
-                    <div class="col-md-4">
-                      <h6 class="mb-2"><i class="bi bi-shield-check text-primary me-2"></i>Authority Dashboard</h6>
-                      <p style="font-size:0.88rem; color:#6c757d;">Cloud backend ingestion → Google Maps real-time tracking → police dashboard with incident management and alert escalation</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Downloads & Resources -->
-            <div class="mt-4">
-              <h4 class="mb-3">Downloads &amp; Resources</h4>
-              <div class="d-flex flex-wrap gap-2">
-                <a href="assets/docs/Saheli_PitchDeck.pptx" class="btn btn-outline-primary btn-sm" download>
-                  <i class="bi bi-file-earmark-ppt me-1"></i> Pitch Deck (PPTX)
-                </a>
-                <a href="assets/docs/Saheli_Doc.pdf" class="btn btn-outline-primary btn-sm" download>
-                  <i class="bi bi-file-earmark-text me-1"></i> Project Document (PDF)
-                </a>
-                <a href="https://saheli-two.vercel.app/" class="btn btn-outline-secondary btn-sm" target="_blank" rel="noopener noreferrer">
-                  <i class="bi bi-globe me-1"></i> Live Website
-                </a>
-                <a href="A6.html" class="btn btn-outline-secondary btn-sm">
-                  <i class="bi bi-trophy me-1"></i> View Aegis Award Details
-                </a>
-              </div>
-            </div>
-
-          </div><!-- /col-lg-8 -->
-
-          <!-- ── RIGHT: Info Sidebar ── -->
-          <div class="col-lg-4">
-            <div class="project-info-card">
-
-              <!-- Project overview card -->
-              <div class="card shadow-sm mb-4">
-                <div class="card-body">
-
-                  <div class="d-flex align-items-center gap-3 mb-3">
-                    <div class="flex-shrink-0" style="width:48px; height:48px; background:#eef5ff; border-radius:50%; display:flex; align-items:center; justify-content:center;">
-                      <i class="bi bi-shield-fill-check text-primary fs-4"></i>
-                    </div>
-                    <div>
-                      <h5 class="mb-0">Saheli</h5>
-                      <small class="text-muted">AI Women's Safety Platform</small>
-                    </div>
-                  </div>
-
-                  <hr class="my-3">
-
-                  <ul class="list-unstyled meta-list mb-0">
-                    <li>
-                      <i class="bi bi-calendar-event text-primary me-2"></i>
-                      <strong>Timeline:</strong> Jan 2024 – Present
-                    </li>
-                    <li>
-                      <i class="bi bi-people text-primary me-2"></i>
-                      <strong>Team:</strong> 4 members
-                    </li>
-                    <li>
-                      <i class="bi bi-person-badge text-primary me-2"></i>
-                      <strong>Role:</strong> Lead Researcher &amp; NLP Developer
-                    </li>
-                    <li>
-                      <i class="bi bi-trophy text-primary me-2"></i>
-                      <strong>Award:</strong> Aegis Graham Bell Award 2025
-                    </li>
-                    <li>
-                      <i class="bi bi-bank text-primary me-2"></i>
-                      <strong>Grant:</strong> AICTE, Government of India
-                    </li>
-                    <li>
-                      <i class="bi bi-journal-text text-primary me-2"></i>
-                      <strong>Publication:</strong> Springer Q1 (Under Review)
-                    </li>
-                    <li>
-                      <i class="bi bi-globe text-primary me-2"></i>
-                      <strong>Status:</strong> Live &amp; publicly accessible
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              <!-- Key Highlights card -->
-              <div class="card shadow-sm mb-4">
-                <div class="card-body">
-                  <h6 class="card-title mb-3"><i class="bi bi-star-fill text-warning me-2"></i>Key Highlights</h6>
-                  <div class="d-flex flex-wrap gap-2">
-                    <span class="highlight-badge"><i class="bi bi-check-circle-fill"></i> Aegis Bell Award</span>
-                    <span class="highlight-badge"><i class="bi bi-check-circle-fill"></i> AICTE Grant</span>
-                    <span class="highlight-badge"><i class="bi bi-check-circle-fill"></i> Springer Q1</span>
-                    <span class="highlight-badge"><i class="bi bi-check-circle-fill"></i> &lt;3s Response</span>
-                    <span class="highlight-badge"><i class="bi bi-check-circle-fill"></i> Live Platform</span>
-                    <span class="highlight-badge"><i class="bi bi-check-circle-fill"></i> Govt. Recognised</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Tech stack card -->
-              <div class="card shadow-sm mb-4">
-                <div class="card-body">
-                  <h6 class="card-title mb-3"><i class="bi bi-tools text-primary me-2"></i>Tech Stack</h6>
-                  <div class="d-flex flex-wrap gap-2">
-                    <span class="highlight-badge">Python</span>
-                    <span class="highlight-badge">TensorFlow</span>
-                    <span class="highlight-badge">NLP</span>
-                    <span class="highlight-badge">Flutter</span>
-                    <span class="highlight-badge">JavaScript</span>
-                    <span class="highlight-badge">Google Maps API</span>
-                    <span class="highlight-badge">Twilio</span>
-                    <span class="highlight-badge">Cloud Backend</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Action buttons -->
-              <div class="d-grid gap-2">
-                <a href="https://saheli-two.vercel.app/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-                  <i class="bi bi-globe me-1"></i> Visit Live Website
-                </a>
-                <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalVideo">
-                  <i class="bi bi-play-btn me-1"></i> Watch Demo Video
-                </button>
-                <a href="A6.html" class="btn btn-outline-secondary">
-                  <i class="bi bi-trophy me-1"></i> View Award Page
-                </a>
-                <a href="index.html#portfolio" class="btn btn-light">
-                  <i class="bi bi-arrow-left me-1"></i> Back to Projects
-                </a>
-              </div>
-
-            </div>
-          </div><!-- /col-lg-4 -->
-
-        </div><!-- /row -->
-      </div><!-- /container -->
-    </section><!-- /Project Details -->
-
-    <!-- Floating actions (mobile only) -->
-    <div class="floating-actions">
-      <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalVideo">
-        <i class="bi bi-play-btn me-1"></i> Watch Demo
-      </button>
-      <a href="assets/docs/Saheli_PitchDeck.pptx" class="btn btn-success" download>
-        <i class="bi bi-file-earmark-ppt me-1"></i> Download Presentation
-      </a>
-      <a href="assets/docs/Saheli_Doc.pdf" class="btn btn-success" download>
-        <i class="bi bi-file-earmark-text me-1"></i> Download Document
-      </a>
-    </div>
-
-  </main><!-- /main -->
-
-  <!-- ══════════════════ DEMO VIDEO MODAL ══════════════════ -->
-  <div class="modal fade" id="modalVideo" tabindex="-1" aria-labelledby="modalVideoLabel" aria-hidden="true">
-    <div class="modal-dialog modal-dialog-centered modal-xl">
-      <div class="modal-content">
-
-        <div class="modal-header">
-          <h5 class="modal-title" id="modalVideoLabel">
-            <i class="bi bi-play-btn me-2 text-primary"></i>Saheli — Demo Video
-          </h5>
-          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-        </div>
-
-        <div class="modal-body p-0">
-          <div class="ratio ratio-16x9" style="max-height:80vh;">
-            <iframe
-              id="demoVideoFrame"
-              data-src="https://drive.google.com/file/d/19HPYSF5UyxATqFga_wLkrW0dJuasNNH-/preview"
-              title="Saheli Demo Video"
-              allow="autoplay; encrypted-media; fullscreen"
-              allowfullscreen
-              style="border:0;">
-            </iframe>
+          <h2>Discovery: who we built for</h2>
+          <div class="two-col">
+            <div class="panel"><h3>75 women</h3><p>Interviews and prototype testing that shaped six design changes, including simpler SOS activation, a discreet fake-shutdown mode and an offline alert fallback.</p></div>
+            <div class="panel"><h3>60 police stations</h3><p>Requirements for emergency workflows and remote monitoring across the Pune region, which became the dashboard spec.</p></div>
           </div>
-        </div>
+          <ul class="list">
+            <li>Wrote <strong>3 PRDs covering 12 core features</strong>, each with user stories, acceptance criteria, edge cases and priorities.</li>
+            <li>Benchmarked <strong>5 competing safety solutions</strong> in a feature matrix and identified 4 differentiators: hands-free voice SOS, fake shutdown, contact prioritization and the police dashboard.</li>
+          </ul>
 
-        <div class="modal-footer">
-          <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
-          <a href="https://saheli-two.vercel.app/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
-            <i class="bi bi-globe me-1"></i> Visit Live Website
-          </a>
-        </div>
+          <h2>How it works</h2>
+          <div class="flow">
+            <div class="step"><div><h3>On-device distress detection</h3><p>Audio is converted to MFCC and log-Mel features and classified by a lightweight CNN keyword-spotting model. INT8 post-training quantization cut the model from 12 MB to 3 MB, so it runs on the phone with <strong>93%+ precision</strong>.</p><ul class="tags"><li class="tag">TensorFlow Lite</li><li class="tag">CNN</li><li class="tag">INT8 quantization</li></ul></div></div>
+            <div class="step"><div><h3>Alert routing</h3><p>An event-driven FastAPI backend validates the SOS, finds the nearest contacts and police station with PostGIS proximity queries, and pushes alerts over WebSockets in <strong>under 2 seconds</strong>.</p><ul class="tags"><li class="tag">FastAPI</li><li class="tag">PostgreSQL / PostGIS</li><li class="tag">Redis</li><li class="tag">WebSockets</li><li class="tag">Docker</li></ul></div></div>
+            <div class="step"><div><h3>Police command center</h3><p>A React dashboard shows live alerts, incident status and red/yellow/green risk zones, refreshing every 10 seconds. A DBSCAN and XGBoost model, explained with SHAP, identified <strong>8 high-risk zones</strong> from 20+ spatiotemporal features.</p><ul class="tags"><li class="tag">React</li><li class="tag">DBSCAN</li><li class="tag">XGBoost</li><li class="tag">SHAP</li></ul></div></div>
+            <div class="step"><div><h3>Automated reporting</h3><p>A scheduled Python and SQL job on AWS RDS produces weekly incident summaries with validation checks and exception logging, cutting preparation time from about 3 hours to 20 minutes.</p><ul class="tags"><li class="tag">AWS RDS</li><li class="tag">pandas</li><li class="tag">SQL</li></ul></div></div>
+          </div>
 
+          <h2>Engineering decisions</h2>
+          <ul class="list">
+            <li><strong>Speed where it matters.</strong> I reduced emergency-alert retrieval latency by 44% (800 → 450 ms) by tuning B-tree indexes and join plans in PostgreSQL, verified with EXPLAIN ANALYZE.</li>
+            <li><strong>Privacy by design.</strong> Location is shared only with consent during an active SOS. The police dashboard uses role-based access, and SOS location records are kept for only 10 hours.</li>
+            <li><strong>Reliability first.</strong> I ran 100 simulated end-to-end SOS scenarios before the pilot, with a 96% success rate.</li>
+          </ul>
+
+          <h2>Delivery and business</h2>
+          <p>I ran Saheli on a 16–20 week roadmap with 8–10 milestones, Agile sprints and a risk register. When integration issues pushed pilot readiness about three weeks behind, I re-scoped around the critical alert path and recovered 15 working days.</p>
+          <div class="callout"><p>Secured about <strong>$10K (₹9.5 lakh) in AICTE government funding</strong> with a market-sizing pitch (TAM ~$50B, India SAM ~$2.15B) and a 3-year, 3-scenario financial model. Actual spending stayed 7% under budget.</p></div>
+
+          <h2>Recognition</h2>
+          <ul class="list">
+            <li><a href="A6.html">National Aegis Graham Bell Award 2025</a>, for social impact through AI.</li>
+            <li>Indian Patent Application No. 202621056643, <em>System and Method for Autonomous Distress Detection and Emergency Response Synchronization</em>, published July 2026.</li>
+            <li>AICTE government funding.</li>
+          </ul>
+
+
+          <h2>Photos</h2>
+          <div class="gallery"><a href="assets/img/gallery/aegis-1.jpg" target="_blank" rel="noopener"><img src="assets/img/gallery/aegis-1.jpg" alt="Sumit Kolpe receiving the National Aegis Graham Bell Award for Saheli" loading="lazy"></a><a href="assets/img/gallery/aegis-2.jpg" target="_blank" rel="noopener"><img src="assets/img/gallery/aegis-2.jpg" alt="Sumit Kolpe receiving the National Aegis Graham Bell Award for Saheli" loading="lazy"></a><a href="assets/img/gallery/aegis-4.jpg" target="_blank" rel="noopener"><img src="assets/img/gallery/aegis-4.jpg" alt="Sumit Kolpe receiving the National Aegis Graham Bell Award for Saheli" loading="lazy"></a></div>
+
+          <nav class="d-next" aria-label="More pages"><a class="right" href="portfolio-details.html"><span>Next →</span>FitMantra: AI Virtual Gym Trainer</a></nav>
+        </article>
+        <aside class="d-side">
+          <div class="panel"><h3>Key facts</h3><ul class="facts-list"><li><span class="k">Timeline</span><span class="v">Jan 2025 – Feb 2026</span></li><li><span class="k">My role</span><span class="v">Product &amp; technical lead</span></li><li><span class="k">Team</span><span class="v">Led 8–10 contributors across ML, app, design and research</span></li><li><span class="k">Recognition</span><span class="v">National Aegis Graham Bell Award 2025</span></li><li><span class="k">Patent</span><span class="v">IN 202621056643 (published Jul 2026)</span></li><li><span class="k">Stack</span><span class="v">TensorFlow Lite, FastAPI, PostgreSQL/PostGIS, Redis, React, AWS RDS, Docker</span></li></ul></div>
+          <div class="panel"><h3>Links &amp; documents</h3><ul class="side-links"><li><a href="https://saheli-two.vercel.app/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i>Live site</a></li><li><a href="#demo"><i class="bi bi-play-circle"></i>Demo video</a></li><li><a href="assets/docs/Saheli_PitchDeck.pdf" target="_blank" rel="noopener"><i class="bi bi-easel"></i>Pitch deck (PDF)</a></li><li><a href="assets/docs/Saheli_Doc.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i>Project document (PDF)</a></li><li><a href="assets/docs/Saheli_Patent.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i>Patent (PDF)</a></li><li><a href="A6.html" target="_blank" rel="noopener"><i class="bi bi-trophy"></i>Award details</a></li></ul></div>
+        </aside>
       </div>
-    </div>
-  </div><!-- /Demo Video Modal -->
-
-  <!-- ══════════════════ FOOTER ══════════════════ -->
-  <footer id="footer" class="footer position-relative light-background">
+    </section>
+  </main>
+  <footer class="site-footer">
     <div class="container">
-      <div class="copyright text-center">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">Sumit Kolpe Portfolio</strong> <span>All Rights Reserved</span></p>
-      </div>
-      <div class="credits text-center mt-2">
-        Designed by Sumit
-      </div>
+      <span>© <span id="year">2026</span> Sumit Pradeep Kolpe</span>
+      <span><a href="index.html">Home</a> · <a href="https://www.linkedin.com/in/sumitkolpe1008/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/sumit-kolpe" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:sumit1@engineering.upenn.edu">Email</a></span>
     </div>
   </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
-    <i class="bi bi-arrow-up-short"></i>
-  </a>
-
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-
-  <!-- Main JS -->
-  <script src="assets/js/main.js"></script>
-
-  <script>
-    document.addEventListener('DOMContentLoaded', function () {
-
-      // ── AOS ──
-      if (typeof AOS !== 'undefined') {
-        AOS.init({ duration: 600, easing: 'ease-in-out', once: true, mirror: false });
-      }
-
-      // ── Swiper (loop:false — single image) ──
-      if (typeof Swiper !== 'undefined') {
-        new Swiper('.portfolio-details-slider', {
-          loop: false,
-          speed: 700,
-          pagination: { el: '.swiper-pagination', clickable: true },
-          navigation: { nextEl: '.swiper-button-next', prevEl: '.swiper-button-prev' }
-        });
-      }
-
-      // ── Demo video modal: lazy-load ──
-      const videoModal = document.getElementById('modalVideo');
-      const iframe     = document.getElementById('demoVideoFrame');
-
-      if (videoModal && iframe) {
-        const src = iframe.getAttribute('data-src');
-        videoModal.addEventListener('show.bs.modal', function () {
-          if (iframe.src !== src) iframe.src = src;
-        });
-        videoModal.addEventListener('hidden.bs.modal', function () {
-          iframe.src = '';
-        });
-      }
-
-    });
-  </script>
-
+  <a href="#top" class="to-top" aria-label="Back to top"><i class="bi bi-arrow-up"></i></a>
+  <script src="assets/js/portfolio.js"></script>
 </body>
 </html>
