@@ -66,6 +66,7 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#awards">Awards</a></li>
         <li><a href="#contact">Contact</a></li>
+        <li class="theme-li"><a class="theme-toggle nav-gh" href="https://github.com/sumit-kolpe" target="_blank" rel="noopener" aria-label="GitHub profile" title="GitHub profile"><i class="bi bi-github"></i></a></li>
         <li class="theme-li"><button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><i class="bi bi-moon-stars"></i><i class="bi bi-sun"></i></button></li>
         <li><a class="btn btn-primary" href="assets/docs/Sumit_Kolpe_Resume.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-text"></i> Resume</a></li>
       </ul>
@@ -197,8 +198,7 @@
     <section class="section section-alt" id="experience">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Experience</span>
-          <h2>Where I've worked</h2>
+          <h2>Experience</h2>
           <p>Industry and research roles focused on applied machine learning, evaluation and analytics.</p>
         </div>
 
@@ -305,9 +305,8 @@
     <section class="section" id="projects">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Projects</span>
-          <h2>Selected projects</h2>
-          <p>Two award-winning products I led end to end, from user research to model to roadmap, plus recent graduate work at Penn.</p>
+          <h2>Projects</h2>
+          <p>Two award-winning products I led end to end, from user research to model to roadmap, plus personal projects in forecasting, fraud, NLP and reinforcement learning, each with public code and tests.</p>
         </div>
 
         <div class="projects-feature">
@@ -315,10 +314,10 @@
           <article class="card reveal">
             <div class="card-top">
               <div class="card-icon"><i class="bi bi-shield-check"></i></div>
-              <div class="card-kicker">Jan 2025 – Feb 2026 · Product &amp; tech lead</div>
+              <div class="card-kicker">Product &amp; tech lead</div>
             </div>
             <div class="badge-line"><span class="badge">National Aegis Graham Bell Award 2025</span><span class="badge blue">Patent published</span></div>
-            <h3>Saheli: AI-Powered Women's Safety Platform</h3>
+            <h3>Saheli, AI-Powered Women's Safety Platform</h3>
             <p>A hands-free SOS system: the phone detects a spoken distress keyword on-device, then alerts the nearest contacts, police station and ambulance with live location. Police get a real-time command dashboard.</p>
             <div class="metric-row">
               <div class="metric"><div class="m">93%+</div><div class="d">distress-detection precision</div></div>
@@ -328,14 +327,17 @@
             <ul class="bullets">
               <li>On-device CNN keyword spotting (MFCC/log-Mel), INT8-quantized with TFLite (12 MB → 3 MB).</li>
               <li>Reduced alert-retrieval latency 44% (800 → 450 ms) by tuning PostgreSQL indexes on AWS RDS.</li>
+              <li>Reduced the highest failure risk score by 67% (RPN 240 → 80) through a DFMEA of 12 failure modes, adding manual SOS and offline fallbacks.</li>
               <li>Secured ~$10K in government funding by turning feedback from 75 women and 60 police stations into 3 PRDs, 12 features and a phased roadmap.</li>
+              <li>Validated the risk forecasting on 817K public Chicago safety reports, cutting weekly forecast error 5.15% versus the strongest of 4 baselines with a pooled Poisson model that beat XGBoost.</li>
             </ul>
             <ul class="tags">
-              <li class="tag">TensorFlow Lite</li><li class="tag">FastAPI</li><li class="tag">PostGIS</li><li class="tag">XGBoost</li><li class="tag">React</li><li class="tag">AWS RDS</li>
+              <li class="tag">TensorFlow Lite</li><li class="tag">FastAPI</li><li class="tag">PostGIS</li><li class="tag">React</li><li class="tag">AWS RDS</li><li class="tag">DuckDB</li><li class="tag">Forecasting</li>
             </ul>
             <div class="card-links">
               <a href="portfolio-details3.html"><i class="bi bi-journal-text"></i> Case study</a>
-              <a href="https://saheli-two.vercel.app/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Website</a>
+              <a href="https://sumit-kolpe.github.io/saheli-website/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Website</a>
+              <a href="https://github.com/sumit-kolpe/saheli-public-safety-analytics" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
               <a href="portfolio-details3.html#demo"><i class="bi bi-play-circle"></i> Demo video</a>
             </div>
           </article>
@@ -344,7 +346,7 @@
           <article class="card reveal">
             <div class="card-top">
               <div class="card-icon"><i class="bi bi-activity"></i></div>
-              <div class="card-kicker">2022 – 2025 · Lead</div>
+              <div class="card-kicker">Lead</div>
             </div>
             <div class="badge-line"><span class="badge">1st of 452 teams</span><span class="badge blue">Patent published</span><span class="badge green">Infosys Best AI Tech</span></div>
             <h3>FitMantra: AI Virtual Gym Trainer</h3>
@@ -375,19 +377,24 @@
           <article class="card reveal">
             <div class="card-top">
               <div class="card-icon"><i class="bi bi-database"></i></div>
-              <div class="card-kicker">Penn CIS 5500 · Fall 2026</div>
+              <div class="card-kicker">Fall 2026</div>
             </div>
-            <h3>FoodBridge: Food-Rescue Matching Platform</h3>
-            <p>Matches Philadelphia surplus-food donors to pantries and shelters. I owned the database design, data pipeline and query optimization. The pipeline loads only after 41 validation checks pass, and entity resolution turned 404 messy city records into 371 organizations with 1.00 precision and recall.</p>
+            <h3>FoodBridge, Food Rescue Data Platform</h3>
+            <p>A web app that matches Philadelphia surplus-food donors to pantries, shelters and meal sites. I built it end to end, from the data pipeline and PostgreSQL schema on AWS RDS to the REST API and React app. The data loads only after 41 quality checks pass, and entity resolution merged 404 City of Philadelphia records into 371 organizations.</p>
             <div class="metric-row">
-              <div class="metric"><div class="m">6,140×</div><div class="d">faster query (113 s → 18.5 ms)</div></div>
-              <div class="metric"><div class="m">469K</div><div class="d">rows, BCNF schema</div></div>
+              <div class="metric"><div class="m">6,140×</div><div class="d">faster query (113.5 s → 18.5 ms)</div></div>
+              <div class="metric"><div class="m">10%</div><div class="d">lower demand forecast error than a 4-week average</div></div>
             </div>
+            <ul class="bullets">
+              <li>Loads 469K rows into a 5-table BCNF schema and answers 12 SQL questions with CTEs and window functions.</li>
+              <li>Poisson regression beat gradient boosting over 13 rolling test windows (28.1% vs 31.3% WAPE for the baseline). Donations and requests are simulated.</li>
+              <li>Docker Compose runs the database, API and app, and GitHub Actions runs 118 automated tests.</li>
+            </ul>
             <ul class="tags">
-              <li class="tag">PostgreSQL</li><li class="tag">AWS RDS</li><li class="tag">Entity Resolution</li><li class="tag">pandas</li><li class="tag">React</li>
+              <li class="tag">PostgreSQL</li><li class="tag">AWS RDS</li><li class="tag">Entity Resolution</li><li class="tag">Forecasting</li><li class="tag">React</li><li class="tag">Docker</li>
             </ul>
             <div class="card-links">
-              <a href="https://github.com/sumit-kolpe/foodbridge" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a>
+              <a href="https://github.com/sumit-kolpe/foodbridge-data-platform" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
             </div>
           </article>
 
@@ -395,19 +402,25 @@
           <article class="card reveal">
             <div class="card-top">
               <div class="card-icon"><i class="bi bi-credit-card-2-front"></i></div>
-              <div class="card-kicker">Penn ESE 5420 · Fall 2026</div>
+              <div class="card-kicker">Fall 2026</div>
             </div>
-            <h3>Fraud Detection under Severe Class Imbalance</h3>
-            <p>Compared five imbalance fixes on 284K card transactions (0.17% fraud) using cost-sensitive evaluation and paired bootstrap confidence intervals.</p>
+            <h3>Fraud Cost Optimization</h3>
+            <p>When fraud is rare, is it worth rebalancing the data, or is it enough to move the flagging cutoff? I tested this on 283K real card payments and 1M synthetic bank account applications with logistic regression and XGBoost, nested validation and paired bootstrap intervals.</p>
             <div class="metric-row">
-              <div class="metric"><div class="m">~45–48%</div><div class="d">lower expected cost vs. baseline</div></div>
-              <div class="metric"><div class="m">0.81</div><div class="d">average precision</div></div>
+              <div class="metric"><div class="m">33%</div><div class="d">lower fraud cost on card payments</div></div>
+              <div class="metric"><div class="m">69%</div><div class="d">lower cost on later months of bank applications</div></div>
             </div>
+            <ul class="bullets">
+              <li>SMOTE, undersampling and class weights gave no reliable gain over a tuned cutoff in 24 cost comparisons.</li>
+              <li>An amount-aware rule cut simulated losses by 8% with 30% fewer reviews.</li>
+              <li>Found honest applicants aged 50+ flagged 3× as often, and 2.3× even with age removed.</li>
+            </ul>
             <ul class="tags">
-              <li class="tag">scikit-learn</li><li class="tag">Gradient Boosting</li><li class="tag">Bootstrap CIs</li><li class="tag">Cost-Sensitive ML</li>
+              <li class="tag">XGBoost</li><li class="tag">Cost-Sensitive ML</li><li class="tag">Nested CV</li><li class="tag">Bootstrap CIs</li><li class="tag">Fairness Testing</li>
             </ul>
             <div class="card-links">
-              <a href="https://github.com/Urav-Dalal/ESE5420_Final_Project" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a>
+              <a href="https://github.com/sumit-kolpe/fraud-cost-optimization" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+              <a href="#research"><i class="bi bi-journal-text"></i> Related course paper</a>
             </div>
           </article>
 
@@ -415,44 +428,109 @@
           <article class="card reveal">
             <div class="card-top">
               <div class="card-icon"><i class="bi bi-ev-front"></i></div>
-              <div class="card-kicker">Penn CIS 5450 · Fall 2026</div>
+              <div class="card-kicker">Fall 2026</div>
             </div>
-            <h3>EV Energy &amp; Thermal Monitoring</h3>
-            <p>Processed 98M+ sensor readings from 7 electric vehicles into trip-level data, then modeled what drives energy use. Outside temperature turned out to be the key driver.</p>
+            <h3>EV Battery Forecasting</h3>
+            <p>Forecasts battery temperature 5 minutes ahead from 98M raw sensor readings across 7 electric vehicles, processed with DuckDB into 911K ten-second records and 2,389 trips.</p>
             <div class="metric-row">
-              <div class="metric"><div class="m">R² 0.84</div><div class="d">trip-energy forecast</div></div>
-              <div class="metric"><div class="m">18%</div><div class="d">lower MAE than Lasso</div></div>
+              <div class="metric"><div class="m">45%</div><div class="d">lower error than a no-change baseline (0.57 → 0.32 °C)</div></div>
+              <div class="metric"><div class="m">37%</div><div class="d">lower error on cars unseen in training</div></div>
             </div>
-            <ul class="tags">
-              <li class="tag">DuckDB</li><li class="tag">pandas</li><li class="tag">XGBoost</li><li class="tag">Random Forest</li>
+            <ul class="bullets">
+              <li>XGBoost and LSTM models with conformal prediction intervals covering 93% of test readings against a 90% target.</li>
+              <li>A heat-up alarm built on the forecast caught 72 of 89 heat-ups, versus 59 for a speed rule.</li>
+              <li>Time-based splits, past-only features and 16 tests in GitHub Actions prevent data leakage.</li>
             </ul>
+            <ul class="tags">
+              <li class="tag">DuckDB</li><li class="tag">XGBoost</li><li class="tag">LSTM</li><li class="tag">Conformal Prediction</li><li class="tag">Sensor Data</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/sumit-kolpe/ev-battery-forecasting" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+            </div>
+          </article>
+
+          <!-- SafeLane -->
+          <article class="card reveal">
+            <div class="card-top">
+              <div class="card-icon"><i class="bi bi-sign-turn-right"></i></div>
+              <div class="card-kicker">Personal project</div>
+            </div>
+            <h3>SafeLane, Reinforcement Learning for Highway Driving</h3>
+            <p>Tests how the reward shapes the way a PPO agent drives in highway-env, and whether it can beat a rule-based driver. 15 agents across 5 reward designs, each scored on 500 unseen episodes. Simulation only.</p>
+            <div class="metric-row">
+              <div class="metric"><div class="m">89%</div><div class="d">driving success vs 70% for rules</div></div>
+              <div class="metric"><div class="m">68% → 4%</div><div class="d">crashes vs a speed-only reward</div></div>
+            </div>
+            <ul class="bullets">
+              <li>Built a Numba traffic simulator matching highway-env to within 0.000001 m, cutting training from about a day to 10 minutes per agent.</li>
+              <li>Replayed 305 crashes and traced 87% to lane changes, then ran reward ablations across 3 seeds per design.</li>
+            </ul>
+            <ul class="tags">
+              <li class="tag">PyTorch</li><li class="tag">Stable-Baselines3 (PPO)</li><li class="tag">Gymnasium</li><li class="tag">Numba</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/sumit-kolpe/safelane-rl" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+            </div>
           </article>
 
           <!-- DistilBERT -->
           <article class="card reveal">
             <div class="card-top">
-              <div class="card-icon"><i class="bi bi-chat-square-text"></i></div>
-              <div class="card-kicker">Dec 2025 – Mar 2026</div>
+              <div class="card-icon"><i class="bi bi-envelope-exclamation"></i></div>
+              <div class="card-kicker">Personal project</div>
             </div>
-            <h3>Misleading-Content Detection with DistilBERT</h3>
-            <p>Fine-tuned DistilBERT on ~20K samples to flag misleading or fraudulent text, with error analysis against a TF-IDF baseline.</p>
+            <h3>Scam Email Detection with DistilBERT</h3>
+            <p>Fine-tuned DistilBERT in PyTorch and Hugging Face on 20K emails, compared against a TF-IDF baseline. Near-copies of the same scam campaign are grouped with MinHash so none crosses a split.</p>
             <div class="metric-row">
-              <div class="metric"><div class="m">0.91</div><div class="d">macro-F1 (92% accuracy)</div></div>
-              <div class="metric"><div class="m">28%</div><div class="d">faster training with FP16</div></div>
+              <div class="metric"><div class="m">92%</div><div class="d">scams caught from held-out sources vs 84% for TF-IDF</div></div>
+              <div class="metric"><div class="m">67% → 94%</div><div class="d">on unseen phishing after 200 labeled emails</div></div>
             </div>
-            <ul class="tags">
-              <li class="tag">Hugging Face</li><li class="tag">PyTorch</li><li class="tag">NLP</li><li class="tag">GPU Training</li>
+            <ul class="bullets">
+              <li>Cut training time 64% with mixed precision and length-based batching, and scoring time 56% with 8-bit quantization.</li>
             </ul>
+            <ul class="tags">
+              <li class="tag">Hugging Face</li><li class="tag">PyTorch</li><li class="tag">NLP</li><li class="tag">Quantization</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/sumit-kolpe/scam-email-distilbert" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+            </div>
+          </article>
+
+          <!-- Quant -->
+          <article class="card reveal">
+            <div class="card-top">
+              <div class="card-icon"><i class="bi bi-graph-up"></i></div>
+              <div class="card-kicker">Personal project</div>
+            </div>
+            <h3>Walk-Forward Portfolio Backtesting</h3>
+            <p>A Python backtesting engine comparing 7 portfolio strategies over 16+ unseen years, with trading costs, delayed execution and bootstrap confidence intervals. The chosen strategy did not beat the market on unseen years.</p>
+            <div class="metric-row">
+              <div class="metric"><div class="m">21%</div><div class="d">lower volatility than the US market (min variance)</div></div>
+              <div class="metric"><div class="m">6.5 pts</div><div class="d">false annual return exposed from hindsight stock picks</div></div>
+            </div>
+            <ul class="bullets">
+              <li>27 automated tests, including checks that altering future returns never changes an earlier trade.</li>
+            </ul>
+            <ul class="tags">
+              <li class="tag">Python</li><li class="tag">SciPy</li><li class="tag">Portfolio Optimization</li><li class="tag">Backtesting</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/sumit-kolpe/quant-portfolio-backtest" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+            </div>
           </article>
 
           <!-- Infosys forecasting dashboard -->
           <article class="card reveal">
             <div class="card-top">
               <div class="card-icon"><i class="bi bi-graph-up-arrow"></i></div>
-              <div class="card-kicker">Infosys · 2024</div>
+              <div class="card-kicker">Infosys internship</div>
             </div>
             <h3>Demand Forecasting &amp; Monitoring Dashboard</h3>
-            <p>A Streamlit and Power BI layer on top of the forecasting models. It compares ARIMA and SARIMA, tracks MAE/RMSE/MAPE, and gives non-technical stakeholders downloadable reports.</p>
+            <p>A Streamlit and Power BI layer on top of the e-commerce demand forecasting models. It compares ARIMA and SARIMA, tracks MAE, RMSE and MAPE, and gives non-technical stakeholders downloadable reports.</p>
+            <div class="metric-row">
+              <div class="metric"><div class="m">20%+</div><div class="d">lower forecast error</div></div>
+              <div class="metric"><div class="m">8+ KPIs</div><div class="d">in DAX over 70K+ records</div></div>
+            </div>
             <ul class="tags">
               <li class="tag">Streamlit</li><li class="tag">Power BI (DAX)</li><li class="tag">SARIMA</li><li class="tag">SQL</li>
             </ul>
@@ -462,10 +540,14 @@
           <article class="card reveal">
             <div class="card-top">
               <div class="card-icon"><i class="bi bi-broadcast"></i></div>
-              <div class="card-kicker">Avignon University · 2025</div>
+              <div class="card-kicker">Avignon University research</div>
             </div>
             <h3>Intrusion Detection for 5G/6G Digital Twins</h3>
-            <p>Time-window telemetry features feed an Isolation Forest anomaly score and an XGBoost attack classifier, using time-based splits, class weighting and SHAP. Includes RIS vs. no-RIS comparisons.</p>
+            <p>Time-window telemetry features feed an Isolation Forest anomaly score and an XGBoost attack classifier, using time-based splits, class weighting and SHAP. Includes RIS vs. no-RIS comparisons across 50+ simulated scenarios.</p>
+            <div class="metric-row">
+              <div class="metric"><div class="m">95%+</div><div class="d">F1-score on DoS detection</div></div>
+              <div class="metric"><div class="m">100K+</div><div class="d">telemetry records</div></div>
+            </div>
             <ul class="tags">
               <li class="tag">XGBoost</li><li class="tag">Isolation Forest</li><li class="tag">OMNeT++</li><li class="tag">SHAP</li>
             </ul>
@@ -478,8 +560,7 @@
     <section class="section section-alt" id="research">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Research &amp; Patents</span>
-          <h2>Patents and papers</h2>
+          <h2>Patents &amp; Papers</h2>
         </div>
         <div class="pubs">
           <article class="pub reveal">
@@ -511,6 +592,7 @@
               <p class="meta">S. P. Kolpe, U. Dalal, M. Phaldesai · ESE 5420 Statistics for Data Science, University of Pennsylvania</p>
             </div>
             <div class="actions">
+              <a class="btn btn-outline btn-sm" href="assets/docs/Fraud_Detection_Course_Paper.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> PDF</a>
               <a class="btn btn-outline btn-sm" href="https://github.com/Urav-Dalal/ESE5420_Final_Project" target="_blank" rel="noopener"><i class="bi bi-github"></i> Code</a>
             </div>
           </article>
@@ -522,7 +604,6 @@
     <section class="section" id="education">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Education</span>
           <h2>Education</h2>
         </div>
         <div class="edu-grid">
@@ -554,18 +635,16 @@
     <section class="section section-alt" id="skills">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Skills</span>
-          <h2>Technical toolkit</h2>
-          <p>Tools I've used in internships, research and shipped products.</p>
+          <h2>Skills</h2>
         </div>
         <div class="skills-grid">
           <div class="panel skill-group reveal">
             <h3><i class="bi bi-code-slash"></i> Languages &amp; Engineering</h3>
-            <ul class="tags"><li class="tag">Python</li><li class="tag">SQL</li><li class="tag">R</li><li class="tag">C++</li><li class="tag">JavaScript</li><li class="tag">AWS (S3, RDS)</li><li class="tag">Databricks</li><li class="tag">Docker</li><li class="tag">FastAPI</li><li class="tag">Git / GitHub</li><li class="tag">Unit Testing</li></ul>
+            <ul class="tags"><li class="tag">Python</li><li class="tag">SQL</li><li class="tag">R</li><li class="tag">C++</li><li class="tag">JavaScript</li><li class="tag">AWS (S3, RDS)</li><li class="tag">Databricks</li><li class="tag">Docker</li><li class="tag">FastAPI</li><li class="tag">Docker Compose</li><li class="tag">Git / GitHub</li><li class="tag">GitHub Actions CI</li><li class="tag">pytest</li></ul>
           </div>
           <div class="panel skill-group reveal">
             <h3><i class="bi bi-diagram-3"></i> Machine Learning &amp; Statistics</h3>
-            <ul class="tags"><li class="tag">scikit-learn</li><li class="tag">XGBoost</li><li class="tag">PyTorch</li><li class="tag">TensorFlow</li><li class="tag">Time-Series Forecasting</li><li class="tag">A/B Testing</li><li class="tag">Hypothesis Testing</li><li class="tag">Regression &amp; Bayesian Methods</li><li class="tag">Recommender Systems</li><li class="tag">Computer Vision (OpenCV, MediaPipe)</li><li class="tag">SHAP</li></ul>
+            <ul class="tags"><li class="tag">scikit-learn</li><li class="tag">XGBoost</li><li class="tag">PyTorch</li><li class="tag">TensorFlow</li><li class="tag">Time-Series Forecasting</li><li class="tag">A/B Testing</li><li class="tag">Hypothesis Testing</li><li class="tag">Regression &amp; Bayesian Methods</li><li class="tag">Poisson &amp; Quantile Regression</li><li class="tag">Conformal Prediction</li><li class="tag">Reinforcement Learning (PPO)</li><li class="tag">Recommender Systems</li><li class="tag">Computer Vision (OpenCV, MediaPipe)</li><li class="tag">SHAP</li></ul>
           </div>
           <div class="panel skill-group reveal">
             <h3><i class="bi bi-stars"></i> LLMs &amp; Generative AI</h3>
@@ -573,7 +652,7 @@
           </div>
           <div class="panel skill-group reveal">
             <h3><i class="bi bi-hdd-stack"></i> Data Engineering &amp; Databases</h3>
-            <ul class="tags"><li class="tag">PySpark</li><li class="tag">Hive</li><li class="tag">DuckDB</li><li class="tag">pandas</li><li class="tag">ETL &amp; Data Validation</li><li class="tag">PostgreSQL / PostGIS</li><li class="tag">Query Optimization</li><li class="tag">Neo4j</li><li class="tag">Redis</li></ul>
+            <ul class="tags"><li class="tag">PySpark</li><li class="tag">Hive</li><li class="tag">DuckDB</li><li class="tag">Parquet</li><li class="tag">pandas</li><li class="tag">ETL &amp; Data Validation</li><li class="tag">PostgreSQL / PostGIS</li><li class="tag">Query Optimization</li><li class="tag">Neo4j</li><li class="tag">Redis</li></ul>
           </div>
           <div class="panel skill-group reveal">
             <h3><i class="bi bi-bar-chart"></i> Analytics &amp; BI</h3>
@@ -591,8 +670,7 @@
     <section class="section" id="awards">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Honors</span>
-          <h2>Awards &amp; recognition</h2>
+          <h2>Awards</h2>
         </div>
         <div class="awards">
           <a class="award reveal" href="A6.html">
@@ -653,8 +731,7 @@
     <section class="section section-alt" id="leadership">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Leadership</span>
-          <h2>Leadership &amp; community</h2>
+          <h2>Leadership</h2>
         </div>
         <div class="lead-grid">
           <article class="panel lead reveal">
@@ -689,8 +766,7 @@
     <section class="section" id="testimonials">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">References</span>
-          <h2>What supervisors say</h2>
+          <h2>References</h2>
         </div>
         <div class="quotes">
           <figure class="quote reveal">
@@ -722,8 +798,7 @@
     <section class="section contact" id="contact">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Contact</span>
-          <h2>Let's talk</h2>
+          <h2>Contact</h2>
           <p>Happy to talk about data science, machine learning and product work. Email is the fastest way to reach me.</p>
         </div>
         <div class="contact-grid reveal">
