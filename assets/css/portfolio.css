@@ -274,16 +274,18 @@ strong { color: var(--ink); font-weight: 600; }
 /* ---------- Publications / patents list ---------- */
 .pubs { display: grid; gap: 1rem; }
 .pub {
-  display: grid; grid-template-columns: 120px 1fr auto; gap: 1.25rem; align-items: start;
+  display: grid; grid-template-columns: 150px 1fr 220px; gap: 1.25rem; align-items: start;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem 1.5rem;
 }
-.pub .type { font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-top: .2rem; }
+.pub .type { font-size: .75rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding-top: .2rem; white-space: nowrap; }
 .pub h3 { font-size: 1.02rem; margin-bottom: .3rem; }
 .pub .meta { font-size: .88rem; color: var(--muted); margin: 0; }
 .pub .actions { display: flex; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; }
+.pub .actions .btn { min-width: 100px; justify-content: center; }
 @media (max-width: 760px) {
   .pub { grid-template-columns: 1fr; gap: .4rem; }
   .pub .actions { justify-content: flex-start; margin-top: .5rem; }
+  .pub .type { white-space: normal; }
 }
 
 /* ---------- Education ---------- */
@@ -549,6 +551,8 @@ a.contact-item:hover { text-decoration: none; border-color: rgba(147, 197, 253, 
 .theme-toggle .bi-sun { display: none; }
 [data-theme="dark"] .theme-toggle .bi-sun { display: inline; }
 [data-theme="dark"] .theme-toggle .bi-moon-stars { display: none; }
+.nav-links a.nav-gh { display: grid; place-items: center; padding: 0; color: var(--ink); font-size: 1.05rem; line-height: 1; }
+.nav-links a.nav-gh:hover { background: var(--surface); border-color: var(--ink); }
 @media (max-width: 960px) { .nav-links .theme-li { order: -1; } .theme-toggle { margin: .25rem 0 .25rem .5rem; } }
 
 [data-theme="dark"] {
