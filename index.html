@@ -306,7 +306,7 @@
       <div class="container">
         <div class="section-head reveal">
           <h2>Projects</h2>
-          <p>Two award-winning products I led end to end, from user research to model to roadmap, plus personal projects in forecasting, fraud, NLP and reinforcement learning, each with public code and tests.</p>
+          <p>Two award-winning products I led end to end, from user research to model to roadmap, plus projects in agentic AI, forecasting, fraud, NLP and reinforcement learning, each with public code and tests.</p>
         </div>
 
         <div class="projects-feature">
@@ -373,6 +373,31 @@
         </div>
 
         <div class="projects-grid">
+          <!-- DropTrace -->
+          <article class="card reveal">
+            <div class="card-top">
+              <div class="card-icon"><i class="bi bi-robot"></i></div>
+              <div class="card-kicker">Personal project</div>
+            </div>
+            <h3>DropTrace, Agentic AI for Revenue Root Cause Analysis</h3>
+            <p>An AI agent that finds why revenue dropped, which segment was hit, which change caused it, what it cost and who should fix it, then writes a ticket only after a person approves. Statistics find and check every number, and the language model reads the human change notes. Tested on 128 planted incidents built on 20.7M real e-commerce events.</p>
+            <div class="metric-row">
+              <div class="metric"><div class="m">51% → 93.8%</div><div class="d">full diagnosis on held-out benchmark incidents</div></div>
+              <div class="metric"><div class="m">82%</div><div class="d">fewer tokens than a free-roaming agent</div></div>
+            </div>
+            <ul class="bullets">
+              <li>Difference-in-differences engine found the cause and segment in 79 of 80 planted incidents and estimated revenue loss with about 10% typical error.</li>
+              <li>LangGraph agent with 6 read-only MCP tools, SQL guardrails and a code verifier diagnosed 24 of 24 unseen failure types and blocked all 48 prompt injection attempts.</li>
+              <li>Runs on Gemini or free local models (82.5% on a 2-core CPU), with FastAPI, Streamlit, Docker Compose and 53 automated tests.</li>
+            </ul>
+            <ul class="tags">
+              <li class="tag">LangGraph</li><li class="tag">MCP</li><li class="tag">DuckDB</li><li class="tag">Causal Inference</li><li class="tag">LLM Evaluation</li><li class="tag">FastAPI</li>
+            </ul>
+            <div class="card-links">
+              <a href="https://github.com/sumit-kolpe/droptrace" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a>
+            </div>
+          </article>
+
           <!-- FoodBridge -->
           <article class="card reveal">
             <div class="card-top">
@@ -644,7 +669,7 @@
           </div>
           <div class="panel skill-group reveal">
             <h3><i class="bi bi-diagram-3"></i> Machine Learning &amp; Statistics</h3>
-            <ul class="tags"><li class="tag">scikit-learn</li><li class="tag">XGBoost</li><li class="tag">PyTorch</li><li class="tag">TensorFlow</li><li class="tag">Time-Series Forecasting</li><li class="tag">A/B Testing</li><li class="tag">Hypothesis Testing</li><li class="tag">Regression &amp; Bayesian Methods</li><li class="tag">Poisson &amp; Quantile Regression</li><li class="tag">Conformal Prediction</li><li class="tag">Reinforcement Learning (PPO)</li><li class="tag">Recommender Systems</li><li class="tag">Computer Vision (OpenCV, MediaPipe)</li><li class="tag">SHAP</li></ul>
+            <ul class="tags"><li class="tag">scikit-learn</li><li class="tag">XGBoost</li><li class="tag">PyTorch</li><li class="tag">TensorFlow</li><li class="tag">Time-Series Forecasting</li><li class="tag">A/B Testing</li><li class="tag">Hypothesis Testing</li><li class="tag">Regression &amp; Bayesian Methods</li><li class="tag">Poisson &amp; Quantile Regression</li><li class="tag">Conformal Prediction</li><li class="tag">Reinforcement Learning (PPO)</li><li class="tag">Difference-in-Differences</li><li class="tag">Recommender Systems</li><li class="tag">Computer Vision (OpenCV, MediaPipe)</li><li class="tag">SHAP</li></ul>
           </div>
           <div class="panel skill-group reveal">
             <h3><i class="bi bi-stars"></i> LLMs &amp; Generative AI</h3>
