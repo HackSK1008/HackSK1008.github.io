@@ -84,8 +84,8 @@
             <p class="role">MSE Data Science &amp; AI · University of Pennsylvania</p>
             <p class="lede">
               I build machine learning systems, measure them rigorously, and lead the teams that ship them.
-              Most recently I was technical lead on a Wharton × Expedia Group project, where my team delivered a
-              multimodal LLM evaluator that reached 97% accuracy and earned VP approval for its next phase.
+              Most recently I was technical lead on a Wharton × Expedia Group project, where I built a
+              7-agent LLM evaluator that reached 98% accuracy on 200 unseen test cases and earned VP approval for its next phase.
               Earlier I worked on forecasting at Infosys and network-security ML research in France, and I hold two published patents.
             </p>
             <div class="hero-meta">
@@ -107,7 +107,7 @@
             <img src="assets/img/profile.jpg" alt="Portrait of Sumit Kolpe" width="640" height="640">
             <div class="portrait-card">
               <div class="k">Most recent</div>
-              <div class="v">Technical Lead, Wharton AI &amp; Analytics Accelerator × Expedia Group</div>
+              <div class="v">Technical Lead, Wharton AI &amp; Analytics × Expedia Group</div>
             </div>
           </div>
         </div>
@@ -117,7 +117,7 @@
     <!-- ===================== Stats ===================== -->
     <div class="container reveal">
       <div class="stats">
-        <div class="stat"><div class="num">97%</div><div class="lbl">LLM evaluator accuracy on the Expedia project (up from 84%)</div></div>
+        <div class="stat"><div class="num">98%</div><div class="lbl">LLM evaluator accuracy on 200 unseen test cases, measured by Expedia's team</div></div>
         <div class="stat"><div class="num">4</div><div class="lbl">Industry &amp; research roles across the US, France, India and the UK</div></div>
         <div class="stat"><div class="num">2</div><div class="lbl">Published Indian patents in applied AI</div></div>
         <div class="stat"><div class="num">~$10K</div><div class="lbl">Government funding secured for Saheli, a product I led from research to pilot</div></div>
@@ -135,8 +135,8 @@
           <div class="reveal">
             <p>
               I'm a first-year MSE student in Data Science &amp; AI at the University of Pennsylvania, on a fully funded,
-              merit-based Government of India Foreign Scholarship. I graduated as Gold Medalist in AI &amp; Data Science
-              from Savitribai Phule Pune University with a 3.92/4.0 GPA.
+              merit-based Government of India Foreign Scholarship. I ranked first of 120 in my AI &amp; Data Science department
+              for four consecutive years at Savitribai Phule Pune University, graduating with a 3.92/4.0 GPA.
             </p>
             <p>
               My work sits where modeling meets production constraints and business decisions. I've evaluated LLM agents
@@ -146,14 +146,14 @@
             </p>
             <p>
               I also lead the product side. For <strong>Saheli</strong>, an AI women's-safety platform, I turned interviews with 75 women and
-              60 police stations into PRDs and a roadmap, secured government funding, and won the National Aegis Graham Bell Award.
+              60 police departments into PRDs and a roadmap, secured government funding, and won the National Aegis Graham Bell Award.
               At Wharton I ran the sprints, the acceptance gates and the VP presentation.
             </p>
           </div>
           <aside class="panel reveal" aria-label="Quick facts">
             <h3>At a glance</h3>
             <ul class="facts">
-              <li><i class="bi bi-mortarboard"></i><div><span class="k">Education</span><span class="v">MSE Data Science &amp; AI, Penn (May 2028)<br>BE AI &amp; Data Science, GPA 3.92/4.0, Gold Medalist</span></div></li>
+              <li><i class="bi bi-mortarboard"></i><div><span class="k">Education</span><span class="v">MSE Data Science &amp; AI, Penn (May 2028)<br>BE AI &amp; Data Science, GPA 3.92/4.0, Department Rank 1 of 120</span></div></li>
               <li><i class="bi bi-cpu"></i><div><span class="k">Focus areas</span><span class="v">LLM evaluation · ML modeling · Experimentation · Data pipelines · Product &amp; program delivery</span></div></li>
               <li><i class="bi bi-envelope"></i><div><span class="k">Email</span><span class="v"><a href="mailto:sumit1@engineering.upenn.edu">sumit1@engineering.upenn.edu</a></span></div></li>
             </ul>
@@ -175,7 +175,7 @@
             <h3>Machine Learning &amp; AI</h3>
             <p>LLM-as-judge evaluation, computer vision, NLP and anomaly detection, from training to edge deployment.</p>
             <ul class="proof">
-              <li>84% → 97% LLM evaluator accuracy</li>
+              <li>84% → 97% LLM evaluator accuracy on held-out human labels</li>
               <li>95%+ F1 on 5G/6G intrusion detection</li>
               <li>93%+ F1 at &lt;100 ms on a Raspberry Pi 4</li>
             </ul>
@@ -209,20 +209,22 @@
             <div>
               <div class="job-head">
                 <div>
-                  <h3>Wharton Analytics Fellow, Technical Lead</h3>
-                  <div class="org">Wharton AI &amp; Analytics Accelerator · Expedia Group project</div>
+                  <h3>Technical Lead</h3>
+                  <div class="org">Wharton AI &amp; Analytics · Expedia Group</div>
                 </div>
                 <div class="when">Sep 2026 – Dec 2026<br>Philadelphia, PA</div>
               </div>
               <ul class="bullets">
-                <li>Delivered a <strong>multimodal LLM-as-judge evaluator</strong> for Expedia's AI travel-shopping agent. It scores 8 quality metrics by combining deterministic checks with Claude Sonnet text and image judges orchestrated in LangGraph.</li>
-                <li>Improved evaluator accuracy from <strong>84% to 97%</strong> and agreement with human labels from <strong>κ 0.65 to 0.91</strong>, and eliminated false passes (6 of 19 → 0) on a 485-label human answer key I built.</li>
-                <li>Raised defect detection on a sealed holdout from <strong>33% to 51%</strong> and reduced false alarms from <strong>34% to 10%</strong> (McNemar p = 0.008) by fixing the failures that 200-request stress tests exposed.</li>
-                <li>Reduced evaluation time by <strong>~80%</strong> (10 → 2 minutes per item) and judge input by <strong>~95%</strong> (31K → 1.5K tokens per conversation) by building a cited, numbered evidence pack.</li>
-                <li>Led 5 analysts through two-week Jira sprints and 5 pre-registered acceptance gates, then presented results to an <strong>Expedia Group Vice President</strong>, who approved advancing the evaluator to its next validation phase.</li>
+                <li>Built a <strong>7-agent LLM evaluator</strong> with LangGraph and modular Python for Expedia's AI travel-shopping agent, with a supervisor routing work across retrieval, parallel Claude judges, critic and reporting agents.</li>
+                <li>Reached <strong>98% accuracy</strong> on 200 unseen test cases measured by Expedia's team, after calibrating few-shot and chain-of-thought judge prompts against human labels and adding consensus checks with selective re-evaluation.</li>
+                <li>Reduced judge input by <strong>about 95%</strong>, from 31K to 1.5K tokens per conversation, by designing a cited evidence pack supported by RAG retrieval with ChromaDB and Sentence Transformers embeddings.</li>
+                <li>Raised accuracy on held-out human labels from <strong>84% to 97%</strong>, and agreement from κ 0.65 to 0.91, by replacing a one-prompt baseline with rule checks and AI judges.</li>
+                <li>Translated Expedia's needs into product requirements and about 50 user stories, leading 5 analysts through two-week Agile sprints and aligning 6 cross-functional stakeholders on priorities.</li>
+                <li>Shortened evaluation from about 10 to 2 minutes per review by automating workflows and guiding analysts through adoption.</li>
+                <li>Presented results and cost-accuracy trade-offs of 7 model options to Expedia's <strong>Vice President</strong>, securing next-phase approval.</li>
               </ul>
               <ul class="tags">
-                <li class="tag tag-accent">LLM Evaluation</li><li class="tag">LangGraph</li><li class="tag">Claude Sonnet</li><li class="tag">Multimodal</li><li class="tag">Python</li><li class="tag">Agile / Jira</li><li class="tag">Stakeholder Management</li>
+                <li class="tag tag-accent">LLM Evaluation</li><li class="tag">LangGraph</li><li class="tag">Claude Sonnet</li><li class="tag">Multimodal</li><li class="tag">Python</li><li class="tag">Agile / Jira</li><li class="tag">Stakeholder Management</li><li class="tag">Multi-Agent Systems</li><li class="tag">RAG</li>
               </ul>
               <div class="job-links"><a href="assets/docs/Wharton_Appointment_Letter.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> Appointment letter</a></div>
             </div>
@@ -328,7 +330,7 @@
               <li>On-device CNN keyword spotting (MFCC/log-Mel), INT8-quantized with TFLite (12 MB → 3 MB).</li>
               <li>Reduced alert-retrieval latency 44% (800 → 450 ms) by tuning PostgreSQL indexes on AWS RDS.</li>
               <li>Reduced the highest failure risk score by 67% (RPN 240 → 80) through a DFMEA of 12 failure modes, adding manual SOS and offline fallbacks.</li>
-              <li>Secured ~$10K in government funding by turning feedback from 75 women and 60 police stations into 3 PRDs, 12 features and a phased roadmap.</li>
+              <li>Secured ~$10K in government funding by turning feedback from 75 women and 60 police departments into 3 PRDs, 12 features and a phased roadmap.</li>
               <li>Validated the risk forecasting on 817K public Chicago safety reports, cutting weekly forecast error 5.15% versus the strongest of 4 baselines with a pooled Poisson model that beat XGBoost.</li>
             </ul>
             <ul class="tags">
@@ -383,10 +385,11 @@
             <p>An AI agent that finds why revenue dropped, which segment was hit, which change caused it, what it cost and who should fix it, then writes a ticket only after a person approves. Statistics find and check every number, and the language model reads the human change notes. Tested on 128 planted incidents built on 20.7M real e-commerce events.</p>
             <div class="metric-row">
               <div class="metric"><div class="m">51% → 93.8%</div><div class="d">full diagnosis on held-out benchmark incidents</div></div>
-              <div class="metric"><div class="m">82%</div><div class="d">fewer tokens than a free-roaming agent</div></div>
+              <div class="metric"><div class="m">84%</div><div class="d">fewer tokens than a free-roaming agent on the same model</div></div>
             </div>
             <ul class="bullets">
               <li>Difference-in-differences engine found the cause and segment in 79 of 80 planted incidents and estimated revenue loss with about 10% typical error.</li>
+              <li>Diagnosed 37 of 40 benchmark incidents versus 23 for a free-roaming agent on the same LLM.</li>
               <li>LangGraph agent with 6 read-only MCP tools, SQL guardrails and a code verifier diagnosed 24 of 24 unseen failure types and blocked all 48 prompt injection attempts.</li>
               <li>Runs on Gemini or free local models (82.5% on a 2-core CPU), with FastAPI, Streamlit, Docker Compose and 53 automated tests.</li>
             </ul>
@@ -634,7 +637,7 @@
         <div class="edu-grid">
           <article class="panel edu reveal">
             <h3 class="school">University of Pennsylvania</h3>
-            <div class="degree">Master of Science in Engineering, Data Science &amp; AI</div>
+            <div class="degree">Master of Science in Engineering in Data Science and Artificial Intelligence</div>
             <div class="when">Aug 2026 – May 2028 (expected) · Philadelphia, PA</div>
             <p>Fully funded by a merit-based Government of India Foreign Scholarship. I chose Penn from nine US admits, including Columbia and Cornell.</p>
             <div class="k">Coursework</div>
@@ -646,7 +649,7 @@
             <h3 class="school">Savitribai Phule Pune University</h3>
             <div class="degree">Bachelor of Engineering, Artificial Intelligence &amp; Data Science</div>
             <div class="when">Jun 2022 – Jun 2026 · MMCOE, Pune, India</div>
-            <p><strong>GPA 3.92 / 4.0 · Gold Medalist.</strong> Academic Topper four years in a row and Best Outgoing Student. Supported by the Cadence Scholarship Program and a Vidyadhan merit scholarship.</p>
+            <p><strong>GPA 3.92 / 4.0 · Department Rank 1 of 120 for four consecutive years.</strong> Best Outgoing Student. Supported by the Cadence Scholarship Program and a Vidyadhan merit scholarship.</p>
             <div class="k">Coursework</div>
             <ul class="tags">
               <li class="tag">Machine Learning</li><li class="tag">Data Structures &amp; Algorithms</li><li class="tag">Statistics</li><li class="tag">DBMS</li><li class="tag">Big Data Analytics</li><li class="tag">Distributed Computing</li><li class="tag">Data Modeling &amp; Visualization</li>
@@ -673,7 +676,7 @@
           </div>
           <div class="panel skill-group reveal">
             <h3><i class="bi bi-stars"></i> LLMs &amp; Generative AI</h3>
-            <ul class="tags"><li class="tag">LLM Evaluation</li><li class="tag">Multimodal Agents</li><li class="tag">LLM-as-Judge</li><li class="tag">RAG</li><li class="tag">LangChain</li><li class="tag">LangGraph</li><li class="tag">Hugging Face</li><li class="tag">Prompt Engineering</li><li class="tag">OpenAI / Anthropic / Gemini APIs</li><li class="tag">MCP</li></ul>
+            <ul class="tags"><li class="tag">LLM Evaluation</li><li class="tag">Multimodal Agents</li><li class="tag">Multi-Agent Systems</li><li class="tag">LLM-as-Judge</li><li class="tag">RAG</li><li class="tag">ChromaDB</li><li class="tag">LangChain</li><li class="tag">LangGraph</li><li class="tag">Hugging Face</li><li class="tag">Prompt Engineering</li><li class="tag">OpenAI / Anthropic / Gemini APIs</li><li class="tag">MCP</li></ul>
           </div>
           <div class="panel skill-group reveal">
             <h3><i class="bi bi-hdd-stack"></i> Data Engineering &amp; Databases</h3>
@@ -728,7 +731,7 @@
           </a>
           <a class="award reveal" href="A8.html">
             <div class="ic"><i class="bi bi-award"></i></div>
-            <div><h3>Gold Medalist &amp; Academic Topper</h3><p>Rank 1 for four consecutive years and Best Outgoing Student, BE AI &amp; Data Science.</p><span class="more">Details →</span></div>
+            <div><h3>Department Rank 1 of 120</h3><p>Ranked first in AI &amp; Data Science for four consecutive years, and named Best Outgoing Student.</p><span class="more">Details →</span></div>
           </a>
           <a class="award reveal" href="A10.html">
             <div class="ic"><i class="bi bi-rocket-takeoff"></i></div>
@@ -767,7 +770,7 @@
           <article class="panel lead reveal">
             <h3>President, NEURA AI &amp; Tech Club</h3>
             <div class="org">MMCOE, Pune · Aug 2024 – Aug 2025</div>
-            <p>Led a 110-member AI community and ran 3 major events, including the national-level "Dexterity". Secured ₹11.5 lakh in sponsorships against a ₹10 lakh budget.</p>
+            <p>Led a 110-member AI community and ran 3 major events, including the national-level "Dexterity". Secured ₹11.5 lakh in sponsorships against a ₹10 lakh budget. Trained 200 workshop participants in Claude Code and ChatGPT.</p>
             <div class="gallery mini"><a href="assets/img/gallery/neura-1.jpg"><img src="assets/img/gallery/neura-1.jpg" alt="NEURA: Dexterity national event inauguration" loading="lazy"></a><a href="assets/img/gallery/neura-2.jpg"><img src="assets/img/gallery/neura-2.jpg" alt="NEURA AI & Tech Club members" loading="lazy"></a><a href="assets/img/gallery/neura-3.jpg"><img src="assets/img/gallery/neura-3.jpg" alt="NEURA computer vision team" loading="lazy"></a><a href="assets/img/gallery/neura-4.jpg"><img src="assets/img/gallery/neura-4.jpg" alt="NEURA event first prize trophy" loading="lazy"></a></div>
             <div class="job-links"><a href="assets/docs/NEURA_Experience_Letter.pdf" target="_blank" rel="noopener"><i class="bi bi-file-earmark-pdf"></i> Experience letter</a></div>
           </article>
